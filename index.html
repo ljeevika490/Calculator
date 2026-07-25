@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scientific Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+
+<div class="header">
+
+<h2 id="modeTitle">Normal Calculator</h2>
+
+<div>
+
+<button id="modeBtn" onclick="toggleMode()">
+Scientific
+</button>
+
+<button id="angleBtn" onclick="toggleAngle()">
+DEG
+</button>
+
+</div>
+
+</div>
+
+<input
+type="text"
+id="display"
+readonly
+placeholder="0"
+>
+
+<!-- Scientific Buttons -->
+
+<div class="scientific" id="scientific">
+
+<button onclick="sin()">sin</button>
+<button onclick="cos()">cos</button>
+<button onclick="tan()">tan</button>
+<button onclick="sqrt()">√</button>
+
+<button onclick="asin()">sin⁻¹</button>
+<button onclick="acos()">cos⁻¹</button>
+<button onclick="atan()">tan⁻¹</button>
+<button onclick="square()">x²</button>
+
+<button onclick="cube()">x³</button>
+<button onclick="power()">xʸ</button>
+<button onclick="log10()">log</button>
+<button onclick="ln()">ln</button>
+
+<button onclick="pi()">π</button>
+<button onclick="e()">e</button>
+<button onclick="factorial()">x!</button>
+<button onclick="inverse()">1/x</button>
+
+<button onclick="abs()">|x|</button>
+<button onclick="exp()">eˣ</button>
+<button onclick="tenPower()">10ˣ</button>
+<button onclick="ans()">Ans</button>
+
+</div>
+
+<!-- Normal Buttons -->
+
+<div class="buttons">
+
+<button onclick="clearDisplay()" class="red">
+C
+</button>
+
+<button onclick="del()">
+DEL
+</button>
+
+<button onclick="append('%')">
+%
+</button>
+
+<button onclick="append('/')">
+÷
+</button>
+
+<button onclick="append('7')">
+7
+</button>
+
+<button onclick="append('8')">
+8
+</button>
+
+<button onclick="append('9')">
+9
+</button>
+
+<button onclick="append('*')">
+×
+</button>
+
+<button onclick="append('4')">
+4
+</button>
+
+<button onclick="append('5')">
+5
+</button>
+
+<button onclick="append('6')">
+6
+</button>
+
+<button onclick="append('-')">
+−
+</button>
+
+<button onclick="append('1')">
+1
+</button>
+
+<button onclick="append('2')">
+2
+</button>
+
+<button onclick="append('3')">
+3
+</button>
+
+<button onclick="append('+')">
++
+</button>
+
+<button onclick="append('0')" class="zero">
+0
+</button>
+
+<button onclick="append('.')">
+.
+</button>
+
+<button onclick="calculate()" class="green">
+=
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
